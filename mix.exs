@@ -1,7 +1,7 @@
 defmodule Mutare.Phoenix.Ecto.MixProject do
   use Mix.Project
 
-  @version "0.1.1"
+  @version "0.1.2"
   @source_url "https://github.com/foxbenjaminfox/mutare_phoenix_ecto"
 
   def project do
@@ -50,7 +50,7 @@ defmodule Mutare.Phoenix.Ecto.MixProject do
     [
       # `Mutare.CoverageAttribution`, the behaviour this package implements and the one
       # function (`attribute_to/1`) it calls.
-      {:mutare, "~> 0.5.0"},
+      {:mutare, "~> 0.6.0"},
       # `Phoenix.Ecto.SQL.Sandbox.decode_metadata/1` reads what the test put in the request.
       {:phoenix_ecto, "~> 4.6"},
       {:telemetry, "~> 1.0"},

@@ -31,7 +31,7 @@ depends on `phoenix_ecto`. By hand, add it as a dev/test dependency:
 ```elixir
 def deps do
   [
-    {:mutare, "~> 0.5.0", only: [:dev, :test], runtime: false},
+    {:mutare, "~> 0.6.0", only: [:dev, :test], runtime: false},
     {:mutare_phoenix_ecto, "~> 0.1", only: [:dev, :test], runtime: false}
   ]
 end
